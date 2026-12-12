@@ -4,7 +4,7 @@
 # I2C Bridge for Flipper Zero
 
 A Flipper Zero app (FAP) that turns the Flipper into a USB → I2C master for
-microsnander's `-P flipper` programmer, first of all to
+[microsnander](https://github.com/OpenIPC/microsnander)'s `-P flipper` programmer, first of all to
 read and write the SPI NAND of SigmaStar SoCs through their I2C ISP (bridge at 0x49, debug port
 at 0x59). The host talks to the app over the Flipper's USB serial port with a small binary
 protocol, see [PROTOCOL.md](PROTOCOL.md).
@@ -87,7 +87,9 @@ engine, see [PROTOCOL.md](PROTOCOL.md).
 
 ## Use with microsnander
 
-The `-P flipper` programmer comes with the microsnander fork, branch `flipper`.
+The `-P flipper` programmer comes with the microsnander fork
+[SergeyZh/microsnander](https://github.com/SergeyZh/microsnander/tree/flipper), branch `flipper`
+(offered to OpenIPC/microsnander as a pull request).
 
 1. Start **I2C Bridge** on the Flipper. The main screen shows the pins, the engine and speed, the counters
    and `USB: off / on / open` (open = a host program has the port open).
@@ -128,3 +130,7 @@ instead of the app, it says so.
 ## Protocol
 
 [PROTOCOL.md](PROTOCOL.md): framing, commands, statuses, pins and the SigmaStar start sequence.
+
+## License
+
+[MIT](LICENSE).

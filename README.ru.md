@@ -4,7 +4,7 @@
 # I2C Bridge для Flipper Zero
 
 Приложение (FAP) для Flipper Zero, которое превращает Flipper в USB → I2C мастер для
-программатора `-P flipper` в microsnander, прежде всего чтобы читать и писать SPI NAND на SoC
+программатора `-P flipper` в [microsnander](https://github.com/OpenIPC/microsnander), прежде всего чтобы читать и писать SPI NAND на SoC
 SigmaStar через их I2C ISP (мост на 0x49, отладочный порт на 0x59). Хост общается с
 приложением через USB-последовательный порт Flipper по небольшому двоичному протоколу, см.
 [PROTOCOL.md](PROTOCOL.md).
@@ -85,7 +85,9 @@ ISP SigmaStar висит на выводах UART-консоли: TX платы 
 
 ## Работа с microsnander
 
-Программатор `-P flipper` есть в форке microsnander, ветка `flipper`.
+Программатор `-P flipper` есть в форке microsnander
+[SergeyZh/microsnander](https://github.com/SergeyZh/microsnander/tree/flipper), ветка `flipper`
+(предложен в OpenIPC/microsnander как pull request).
 
 1. Запустите на Flipper **I2C Bridge**. На главном экране — выводы, движок и скорость, счётчики и
    `USB: off / on / open` (open — порт открыт программой на хосте).
@@ -127,3 +129,7 @@ ISP SigmaStar висит на выводах UART-консоли: TX платы 
 
 [PROTOCOL.md](PROTOCOL.md): кадры, команды, статусы, выводы и последовательность запуска
 SigmaStar.
+
+## Лицензия
+
+[MIT](LICENSE).
