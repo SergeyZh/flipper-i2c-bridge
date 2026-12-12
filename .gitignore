@@ -1,0 +1,16 @@
+# ufbt
+dist/
+.ufbt/
+.vscode/
+.clang-format
+.editorconfig
+.env
+*.sconsign*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

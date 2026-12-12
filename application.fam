@@ -1,0 +1,11 @@
+App(
+    appid="i2c_bridge",
+    name="I2C Bridge",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="i2c_bridge_app",
+    stack_size=2 * 1024,
+    fap_category="GPIO",
+    fap_version="1.0",
+    fap_icon="i2c_bridge.png",
+    fap_description="USB to I2C bridge for microsnander (SigmaStar ISP)",
+)
